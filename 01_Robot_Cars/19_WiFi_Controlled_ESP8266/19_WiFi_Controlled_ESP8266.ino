@@ -33,6 +33,7 @@
 #define IN4 D0
 
 const char* WIFI_NAME = "RobotCar";
+// CHANGE THIS before using the car anywhere public: this demo password is published on GitHub.
 const char* WIFI_PASS = "12345678";   // at least 8 characters
 
 ESP8266WebServer server(80);
