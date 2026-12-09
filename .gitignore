@@ -10,3 +10,9 @@ build/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Secrets: never commit
+.env
+secrets.h
+*.pem
+*.key
